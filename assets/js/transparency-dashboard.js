@@ -13,7 +13,7 @@
   const DPWH_PROJECTS = [
     {
       id: '25CJ0214',
-      title: 'Rehabilitation of San Manuel Road Network',
+      title: 'Rehabilitation of San Manuel Road Network (Annex 2)',
       office: 'DPWH Tarlac 1st District Engineering Office',
       category: 'Road Rehabilitation',
       coords: [15.7989, 120.6068],
@@ -25,7 +25,7 @@
       notes: 'Primary municipal road network improvements along Poblacion–San Miguel–Lanat corridors.',
     },
     {
-      id: 'BYPASS-MS',
+      id: '25CJ0122',
       title: 'Moncada – San Manuel Bypass Road (Phase P)',
       office: 'DPWH Tarlac 1st District Engineering Office',
       category: 'Bypass Corridor',
@@ -35,24 +35,24 @@
         [15.7815, 120.6052],
         [15.7940, 120.6062],
       ],
-      notes: 'Southern bypass segment decongesting MacArthur Highway freight traffic into San Manuel.',
+      notes: 'Construction of by-pass and diversion roads decongesting MacArthur Highway traffic between Moncada and San Manuel.',
     },
     {
-      id: 'BYPASS-N2',
-      title: 'San Manuel Northern Bypass Road (Segment 2)',
+      id: '25CJ0268',
+      title: 'Moncada – San Manuel Bypass Road (Segment 12)',
       office: 'DPWH Tarlac 1st District Engineering Office',
-      category: 'Inter-Provincial Bypass',
+      category: 'Bypass Corridor',
       coords: [15.8265, 120.5985],
       route: [
         [15.8120, 120.6030],
         [15.8265, 120.5985],
         [15.8390, 120.5930],
       ],
-      notes: 'Northern logistics bypass connecting San Felipe and San Agustin toward the Tarlac–Pangasinan border.',
+      notes: 'Continued bypass corridor segment improving northern Tarlac agricultural and logistics mobility.',
     },
     {
-      id: '25CJ0014',
-      title: 'Flood Control & Slope Protection Structure',
+      id: '25CJ0170',
+      title: 'Flood Control Structures along Pait Manok River (Segment 26)',
       office: 'DPWH Tarlac 1st District Engineering Office',
       category: 'Flood Mitigation',
       coords: [15.8084, 120.6157],
@@ -61,7 +61,7 @@
         [15.8084, 120.6157],
         [15.8130, 120.6175],
       ],
-      notes: 'Riverbank protection and drainage mitigation protecting low-lying agricultural barangays.',
+      notes: 'Riverbank slope protection and flood mitigation along the Pait Manok River section in San Manuel, Tarlac.',
     },
   ];
 

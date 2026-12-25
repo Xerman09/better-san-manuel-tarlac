@@ -48,7 +48,7 @@
 
     // Transparency & Data
     { title: 'BLGF CY 2024 Fiscal Transparency', meta: 'Revenue ₱294.05M · Expenditure ₱238.13M · 1st Class Municipality', category: 'Transparency', href: '#transparency-dashboard' },
-    { title: 'DPWH Tarlac 1st DEO Infrastructure Map', meta: 'Road network rehab (25CJ0214), bypass corridors & flood control (25CJ0014)', category: 'Transparency', href: '#transparency-dashboard' },
+    { title: 'DPWH Tarlac 1st DEO Infrastructure Map', meta: 'Road network rehab (25CJ0214), bypass corridors (25CJ0122, 25CJ0268) & Pait Manok flood control (25CJ0170)', category: 'Transparency', href: '#transparency-dashboard' },
     { title: 'COA Audit Reports & PhilGEPS', meta: 'Annual Audit Reports & CY 2025 Annual Procurement Plan', category: 'Transparency', href: '#transparency-dashboard' },
 
     // Landmarks
