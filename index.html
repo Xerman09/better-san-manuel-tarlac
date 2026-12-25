@@ -732,6 +732,70 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.1: Explore by Barangay (15 Official Barangays Voronoi SVG Explorer) -->
+    <section id="explore-by-barangay" class="section" aria-labelledby="barangay-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-map-fill" aria-hidden="true"></i>
+            15 Official Barangays · PSGC 0306914000
+          </span>
+          <h2 id="barangay-title" class="section-title">Explore San Manuel by Barangay</h2>
+          <p class="section-lead">
+            Click any of the 15 Voronoi-mapped barangays of San Manuel, Tarlac to inspect exact PSA 2024 &amp; 2020 census figures and COMELEC 2025 voter counts (Total: 29,693 residents · 18,075 voters).
+          </p>
+        </div>
+
+        <div id="barangay-quick-pills" class="filter-pills" style="margin-bottom: 1.25rem;" aria-label="Quick select barangay"></div>
+
+        <div class="barangay-explorer-grid">
+          <div id="barangay-svg-container" class="barangay-svg-wrap" aria-live="polite">
+            Loading 15-barangay interactive map...
+          </div>
+
+          <aside class="card" aria-label="Selected barangay details">
+            <span class="section-kicker" style="margin-bottom: 0.5rem;">Barangay Profile</span>
+            <h3 id="brgy-detail-name" style="margin: 0 0 0.25rem; font-size: 1.45rem;">Barangay Poblacion</h3>
+            <p id="brgy-detail-notes" style="margin: 0 0 1rem; color: var(--text-secondary); font-size: 0.92rem;">Town Center / Municipal Hall</p>
+
+            <div class="grid-2" style="gap: 0.75rem; margin-bottom: 1rem;">
+              <div class="stat-card" style="padding: 0.85rem;">
+                <span class="stat-label">PSA 2024 Pop</span>
+                <strong id="brgy-detail-pop2024" class="stat-value tabular-nums" style="font-size: 1.35rem;">1,585</strong>
+              </div>
+              <div class="stat-card" style="padding: 0.85rem;">
+                <span class="stat-label">PSA 2020 Pop</span>
+                <strong id="brgy-detail-pop2020" class="stat-value tabular-nums" style="font-size: 1.35rem;">1,549</strong>
+              </div>
+              <div class="stat-card" style="padding: 0.85rem;">
+                <span class="stat-label">2025 Voters</span>
+                <strong id="brgy-detail-voters" class="stat-value tabular-nums" style="font-size: 1.35rem;">1,072</strong>
+              </div>
+              <div class="stat-card" style="padding: 0.85rem;">
+                <span class="stat-label">Centroid</span>
+                <strong id="brgy-detail-coords" class="tabular-nums" style="font-size: 0.88rem; color: var(--brand-forest);">15.7989° N, 120.6068° E</strong>
+              </div>
+            </div>
+
+            <a
+              id="brgy-detail-directions"
+              href="https://www.google.com/maps/search/?api=1&query=Poblacion,+San+Manuel,+Tarlac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              style="width: 100%;"
+            >
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              Open Directions in Google Maps
+            </a>
+            <p style="font-size: 0.78rem; color: var(--text-muted); margin: 0.75rem 0 0;">
+              Municipal Total (15 Barangays): <strong>29,693</strong> (PSA 2024) · <strong>28,387</strong> (PSA 2020) · <strong>18,075</strong> voters (COMELEC 2025).
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -758,6 +822,7 @@
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/transparency-dashboard.js" defer></script>
+  <script src="assets/js/barangay-explorer.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
