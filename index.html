@@ -103,131 +103,76 @@
   <link rel="stylesheet" href="assets/css/ui-enhancements.css" />
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Critical-Only Advisory Banner (hidden unless critical:true in data/advisories.json) -->
+  <div id="advisory-banner" class="advisory-banner" role="alert" hidden>
+    <div class="container advisory-banner-inner">
+      <div class="advisory-content">
+        <span class="advisory-badge" data-advisory-badge>CRITICAL ADVISORY</span>
+        <strong data-advisory-title></strong>
+        <span data-advisory-message></span>
+        <small data-advisory-source></small>
+      </div>
+      <div class="advisory-actions">
+        <a class="advisory-link" data-advisory-link href="#" target="_blank" rel="noopener noreferrer" hidden>Details</a>
+        <button type="button" class="advisory-dismiss" data-advisory-dismiss aria-label="Dismiss advisory">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Single-Row Emergency Hotline Carousel -->
+  <div class="hotline-bar" role="region" aria-label="San Manuel, Tarlac Emergency Hotlines">
+    <div class="container">
+      <div class="hotline-inner">
+        <span class="hotline-label">
+          <i class="bi bi-telephone-inbound-fill" aria-hidden="true"></i>
+          San Manuel Hotlines:
+        </span>
+        <a class="hotline-pill hotline-pill--emergency" href="tel:911">
+          <i class="bi bi-exclamation-octagon-fill" aria-hidden="true"></i>
+          <strong>911</strong> National Emergency
+        </a>
+        <a class="hotline-pill" href="tel:+639985985492">
+          <strong>PNP</strong> 0998-598-5492
+        </a>
+        <a class="hotline-pill" href="tel:+639234228868">
+          <strong>BFP</strong> 0923-422-8868
+        </a>
+        <a class="hotline-pill" href="tel:+63456060372">
+          <strong>Municipal Hall</strong> (045) 606-0372
+        </a>
+        <a class="hotline-pill" href="tel:+639190096354">
+          <strong>RHU</strong> 0919-009-6354
+        </a>
+        <a class="hotline-pill" href="tel:+639958366638">
+          <strong>MDRRMO</strong> 0995-836-6638
+        </a>
+        <a class="hotline-pill" href="tel:+639088872339">
+          <strong>Tarlac PDRRMO</strong> 0908-887-2339
+        </a>
+      </div>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand" aria-label="Better San Manuel, Tarlac Home">
-        <span class="brand-mark" aria-hidden="true">
-          <i class="bi bi-building-check"></i>
-        </span>
-        <span class="brand-text">
-          <strong>BetterSanManuel</strong>
-          <small>San Manuel, Tarlac</small>
-        </span>
+      <a href="#top" class="brand-link" aria-label="BetterSanManuel — San Manuel, Tarlac Home">
+        <img
+          src="assets/images/logo/logo-wordmark-dark.svg"
+          alt="BetterSanManuel — San Manuel, Tarlac"
+          class="brand-logo-img"
+          width="210"
+          height="42"
+          decoding="async"
+        />
       </a>
-
-      <span class="status-pill" role="status">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        Currently Building
-      </span>
     </div>
   </header>
 
-  <main class="container main-content">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-badge">
-        <i class="bi bi-hammer" aria-hidden="true"></i>
-        <span>Civic Portal Under Active Development</span>
-      </div>
+  <main id="main-content"></main>
 
-      <h1 id="hero-title">
-        We are currently building <span class="accent">Better San Manuel, Tarlac</span>.
-      </h1>
-
-      <p class="hero-subtitle">
-        A fast, zero-framework, citizen-first digital hub for the
-        <strong>Municipality of San Manuel, Tarlac</strong> &mdash; bringing public
-        services, interactive GIS maps, live weather monitoring, and open local data
-        into one accessible place.
-      </p>
-
-      <div class="progress-card" aria-label="Development progress">
-        <div class="progress-header">
-          <span class="progress-label">
-            <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
-            Foundation &amp; Core Architecture
-          </span>
-          <span class="progress-stage">Phase 1 &bull; In Progress</span>
-        </div>
-        <div
-          class="progress-track"
-          role="progressbar"
-          aria-valuenow="25"
-          aria-valuemin="0"
-          aria-valuemax="100"
-          aria-label="Build progress"
-        >
-          <div class="progress-fill" style="width: 25%"></div>
-        </div>
-        <p class="progress-note">
-          Structuring municipal datasets, barangay directories, and offline-ready
-          static web architecture.
-        </p>
-      </div>
-    </section>
-
-    <section class="pillars" aria-labelledby="pillars-title">
-      <h2 id="pillars-title" class="section-heading">What&rsquo;s Coming to Better San Manuel</h2>
-      <div class="pillar-grid">
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-card-checklist" aria-hidden="true"></i>
-          </div>
-          <h3>Citizen Services &amp; Directory</h3>
-          <p>
-            Clear guides, office contacts, and LGU service directories across
-            San Manuel&rsquo;s municipal offices and barangays.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-geo-alt" aria-hidden="true"></i>
-          </div>
-          <h3>GIS &amp; Infrastructure Map</h3>
-          <p>
-            Interactive mapping of public facilities, emergency hotlines, and
-            municipal infrastructure projects.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-cloud-lightning-rain" aria-hidden="true"></i>
-          </div>
-          <h3>Live Weather &amp; Readiness</h3>
-          <p>
-            Real-time weather radar, typhoon tracking, and disaster preparedness
-            resources for San Manuel communities.
-          </p>
-        </article>
-
-        <article class="pillar-card">
-          <div class="pillar-icon">
-            <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
-          </div>
-          <h3>Open Data &amp; Transparency</h3>
-          <p>
-            Accessible, lightweight JSON-powered municipal profiles, budgets, and
-            civic updates built for everyone.
-          </p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>
-        <strong>Better San Manuel, Tarlac</strong> &bull; Built with Vanilla HTML5, CSS3 &amp; ES6+ JS
-      </p>
-      <p class="footer-meta">
-        &copy; <span id="current-year">2026</span> BetterSanManuel Initiative. Stay tuned for launch.
-      </p>
-    </div>
-  </footer>
-
+  <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
