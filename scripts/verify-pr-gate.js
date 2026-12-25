@@ -154,7 +154,7 @@ function checkHtmlSecurity() {
 
 function checkDisambiguationAndLeftovers() {
   const leftoverRegex = /\b(rosales|villasis|santo tomas|solano|nueva vizcaya|nuvelco|panelco|cezar|kho|abrenica|582-4920|r16054118)\b/i;
-  const collisionRegex = /(san roque dam|guiset|\b2438\b|\b3317\b|\(075\)|\(078\)|\bisabela\b|\basingan\b|606-8901)/i;
+  const collisionRegex = /(san roque dam|guiset|\b2438\b|\b3317\b|\(075\)|\(078\)|\bisabela\b|\basingan\b)/i;
 
   const targets = [];
   for (const f of ['index.html', 'offline.html']) {

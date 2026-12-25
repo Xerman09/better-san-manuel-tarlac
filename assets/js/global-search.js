@@ -64,7 +64,7 @@
     // Hotlines & Utilities
     { title: 'PNP San Manuel Police Station', meta: '0998-598-5492 / 0999-805-2045 · Chief: 0998-967-3104', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'BFP San Manuel Fire Station', meta: '0923-422-8868 · Fire & Rescue', category: 'Hotline', href: '#emergency-hotlines-directory' },
-    { title: 'TARELCO I Electric Cooperative', meta: 'Main (045) 931-1000 / 0947-993-0551 · Moncada Area (045) 606-5324', category: 'Hotline', href: '#emergency-hotlines-directory' },
+    { title: 'TARELCO I Electric Cooperative', meta: 'Main (045) 931-1000 / 0947-993-0551 · San Manuel Area (045) 606-8901 · Moncada Area (045) 606-5324', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'San Manuel Municipal Water System (SMWS)', meta: '(045) 606-0372 · Moncada WD (045) 606-5407 / 0917-183-9637', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'Tarlac PDRRMO & Nearest Hospitals', meta: 'PDRRMO 0908-887-2339 · Moncada District Hospital 0998-593-4277', category: 'Hotline', href: '#emergency-hotlines-directory' },
   ];
