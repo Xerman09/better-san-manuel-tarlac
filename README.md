@@ -1,41 +1,32 @@
-# Better San Manuel, Tarlac
+# BetterSanManuel — Municipality of San Manuel, Tarlac Civic Portal
 
-An open, citizen-centered digital portal for the **Municipality of San Manuel, Tarlac** — bringing public services, interactive GIS maps, live weather monitoring, and open local data into one accessible, zero-framework static web experience.
+An open, zero-framework, volunteer-built civic portal for the **Municipality of San Manuel, Tarlac** (Central Luzon / Region III · ZIP `2309` · PSGC `0306914000` · 15 Official Barangays).
 
-## Current Status
+- **Live Domain:** [bettersanmanueltarlac.org](https://bettersanmanueltarlac.org)
+- **Official LGU Website:** [sanmanueltarlac.gov.ph](https://sanmanueltarlac.gov.ph)
+- **Official LGU Facebook:** [facebook.com/LGUSanManuelTarlac](https://www.facebook.com/LGUSanManuelTarlac)
+- **Cost to the People of San Manuel, Tarlac:** **₱0**
 
-**Phase 1 — Currently Building**
+## Key Features
 
-A temporary under-construction landing page is currently live while core municipal datasets, barangay directories, and static web architecture are being structured.
+- **Verified Municipal Data Only (`AGENTS.md` Rule #4):** Built exclusively from PSA 2024 & 2020 Censuses (`29,693` residents across 15 barangays), COMELEC May 12, 2025 results (`18,075` voters), DOF/BLGF CY 2024 fiscal accounts (`1st Class` under DOF DO 074-2024; `₱294.05M` revenue), DPWH Tarlac 1st DEO corridors, PNP, BFP, RHU, SMWS/Moncada WD, and TARELCO I.
+- **Interactive 15-Barangay Voronoi SVG Map & GIS Directory:** Clipped to San Manuel's verified OpenStreetMap municipal boundary with 29 categorized POIs.
+- **Live Weather, Windy Typhoon Radar & Emergency Hotlines:** Centered on `15.7975° N, 120.6072° E` with offline-ready PWA emergency fallback (`offline.html`, `sw.js`).
+- **Multilingual & Accessible:** Instant `EN / FIL / ILO` language switcher, `Ctrl+K` global search modal, floating accessibility toolbar, and passive Web Crypto SHA-256 anti-bot shield.
+- **Strict Static Security:** Clean URLs, strict CSP (no `'unsafe-inline'` in `script-src`), HSTS, COOP, `X-Frame-Options: DENY`, and automated PR Quality Gate.
 
-## Planned Pillars
+## Scripts & Verification
 
-- **Citizen Services & Directory** — Clear guides, office contacts, and LGU service directories across San Manuel's municipal offices and barangays.
-- **GIS & Infrastructure Map** — Interactive mapping of public facilities, emergency hotlines, and municipal infrastructure projects.
-- **Live Weather & Readiness** — Real-time weather radar, typhoon tracking, and disaster preparedness resources for San Manuel communities.
-- **Open Data & Transparency** — Accessible, lightweight JSON-powered municipal profiles, budgets, and civic updates.
+```bash
+# Run automated security, syntax, JSON, and disambiguation quality gate
+node scripts/verify-pr-gate.js
 
-## Tech Stack
+# Regenerate original BetterSanManuel geometric emblem & favicons
+node scripts/generate_sanmanueltarlac_logo.js
 
-- Vanilla HTML5, CSS3, and ES6+ JavaScript
-- Zero-framework static architecture (`vercel.json` configured with `cleanUrls: true`, `trailingSlash: false`)
-- Inter font (Google Fonts) & Bootstrap Icons 1.11.1
+# Refresh verified San Manuel, Tarlac Google News RSS headlines
+node scripts/sync-san-manuel-tarlac-news.js
 
-## Project Structure
-
-```text
-.
-├── assets/
-│   ├── css/
-│   │   └── style.css
-│   └── js/
-│       └── main.js
-├── index.html
-├── README.md
-└── vercel.json
+# Sync canonical domain, sitemap.xml, and robots.txt
+node scripts/sync-seo-domain.js https://bettersanmanueltarlac.org
 ```
-
-## Development Workflow
-
-- Every change should be committed to Git with a clear, descriptive commit message.
-- Remote repository: `https://github.com/Xerman09/better-san-manuel-tarlac.git`
