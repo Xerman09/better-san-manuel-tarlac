@@ -1,0 +1,27 @@
+{
+  "name": "bettersanmanueltarlac",
+  "version": "1.0.0",
+  "description": "BetterSanManuel — Open, citizen-first civic portal for the Municipality of San Manuel, Tarlac (Region III, ZIP 2309).",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-san-manuel-tarlac.git"
+  },
+  "homepage": "https://bettersanmanueltarlac.org",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "generate:logo": "node scripts/generate_sanmanueltarlac_logo.js",
+    "sync:news": "node scripts/sync-san-manuel-tarlac-news.js",
+    "sync:seo": "node scripts/sync-seo-domain.js https://bettersanmanueltarlac.org"
+  },
+  "keywords": [
+    "san-manuel-tarlac",
+    "tarlac",
+    "better-lgu",
+    "civic-tech",
+    "philippines",
+    "open-data",
+    "transparency"
+  ],
+  "license": "MIT"
+}
