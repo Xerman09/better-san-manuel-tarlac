@@ -12,7 +12,7 @@ const QUERY = '"San Manuel, Tarlac" -Pangasinan -Isabela -"Tarlac City"';
 const RSS_URL = `https://news.google.com/rss/search?q=${encodeURIComponent(QUERY)}&hl=en-PH&gl=PH&ceid=PH:en`;
 const OUT_FILE = path.resolve(__dirname, '..', 'data', 'news-headlines.json');
 
-const BLOCKLIST = /(pangasinan|isabela|tarlac city|san roque|guiset|asingan|rosales|villasis|santo tomas|solano|nueva vizcaya|accuweather|weather forecast)/i;
+const BLOCKLIST = /(pangasinan|isabela|tarlac city|san roque|guiset|asingan|rosales|villasis|santo tomas|solano|nueva vizcaya|accuweather|weather forecast|sped ac is a)/i;
 
 function decodeXml(str) {
   return String(str || '')
