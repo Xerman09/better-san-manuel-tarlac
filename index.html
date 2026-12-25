@@ -3,12 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Better San Manuel, Tarlac — Currently Building</title>
+  <title>BetterSanManuel — Municipality of San Manuel, Tarlac Civic Portal</title>
   <meta
     name="description"
-    content="We are currently building Better San Manuel, Tarlac — an open, citizen-centered digital portal for public services, transparency, and community data in San Manuel, Tarlac."
+    content="Open citizen portal for San Manuel, Tarlac (Region III, ZIP 2309): verified services, 15-barangay GIS map, BLGF transparency, live weather &amp; hotlines."
   />
   <meta name="theme-color" content="#0f5132" />
+  <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="PH-TAR" />
+  <meta name="geo.placename" content="San Manuel, Tarlac" />
+  <meta name="geo.position" content="15.7975;120.6072" />
+  <meta name="ICBM" content="15.7975, 120.6072" />
+
+  <link rel="canonical" href="https://bettersanmanueltarlac.org/" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="assets/images/logo/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/images/logo/favicon.svg" />
+
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BetterSanManuel" />
+  <meta property="og:title" content="BetterSanManuel — Municipality of San Manuel, Tarlac Civic Portal" />
+  <meta
+    property="og:description"
+    content="Open citizen portal for San Manuel, Tarlac (Region III, ZIP 2309): verified services, 15-barangay GIS map, BLGF transparency, live weather &amp; hotlines."
+  />
+  <meta property="og:url" content="https://bettersanmanueltarlac.org/" />
+  <meta property="og:image" content="https://bettersanmanueltarlac.org/assets/images/banners/opengraph.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_PH" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BetterSanManuel — Municipality of San Manuel, Tarlac" />
+  <meta
+    name="twitter:description"
+    content="Verified civic services, 15-barangay GIS map, BLGF fiscal transparency, and emergency hotlines for San Manuel, Tarlac (ZIP 2309)."
+  />
+  <meta name="twitter:image" content="https://bettersanmanueltarlac.org/assets/images/banners/opengraph.png" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GovernmentOrganization",
+      "name": "Municipality of San Manuel, Tarlac",
+      "alternateName": "BetterSanManuel Civic Portal",
+      "url": "https://bettersanmanueltarlac.org/",
+      "logo": "https://bettersanmanueltarlac.org/assets/images/logo/favicon.svg",
+      "image": "https://bettersanmanueltarlac.org/assets/images/banners/opengraph.png",
+      "telephone": "+63-45-606-0372",
+      "email": "webinquiries@sanmanueltarlac.gov.ph",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "MacArthur Highway, Brgy. Poblacion",
+        "addressLocality": "San Manuel",
+        "addressRegion": "Tarlac",
+        "postalCode": "2309",
+        "addressCountry": "PH"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 15.7975,
+        "longitude": 120.6072
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "San Manuel, Tarlac"
+      },
+      "sameAs": [
+        "https://sanmanueltarlac.gov.ph",
+        "https://www.facebook.com/LGUSanManuelTarlac"
+      ]
+    }
+  </script>
 
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,7 +92,15 @@
     href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
   />
 
+  <!-- Leaflet 1.9.4 -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+
   <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/ui-enhancements.css" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
