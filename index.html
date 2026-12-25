@@ -155,7 +155,7 @@
     </div>
   </div>
 
-  <header class="site-header">
+  <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand-link" aria-label="BetterSanManuel — San Manuel, Tarlac Home">
         <img
@@ -167,12 +167,66 @@
           decoding="async"
         />
       </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about-sanmanuel" data-i18n="nav-about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav-services">Services</a>
+        <a href="#transparency-dashboard" data-i18n="nav-transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav-barangays">Barangays</a>
+        <a href="#gis-directory" data-i18n="nav-gis">GIS Map</a>
+        <a href="#emergency-hotlines-directory" data-i18n="nav-hotlines">Hotlines</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="open-global-search" class="search-trigger-btn" aria-label="Search San Manuel, Tarlac (Ctrl+K)">
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <span class="search-label">Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false">FIL</button>
+          <button type="button" class="lang-btn" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+
+        <button
+          type="button"
+          id="mobile-nav-toggle"
+          class="mobile-nav-toggle"
+          aria-controls="main-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main-content"></main>
 
+  <!-- Ctrl+K Global Search Modal -->
+  <div id="global-search-modal" class="search-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
+    <div class="search-modal">
+      <div class="search-modal-header">
+        <i class="bi bi-search" aria-hidden="true"></i>
+        <label id="global-search-title" class="sr-only" for="global-search-input">Search San Manuel, Tarlac</label>
+        <input
+          type="search"
+          id="global-search-input"
+          placeholder="Search 15 barangays, officials, offices, TARELCO I, landmarks..."
+          autocomplete="off"
+        />
+        <button type="button" id="global-search-close" class="btn btn-outline" style="padding: 0.25rem 0.6rem; font-size: 0.78rem;">ESC</button>
+      </div>
+      <ul id="global-search-results" class="search-results-list" aria-live="polite"></ul>
+    </div>
+  </div>
+
   <script src="assets/js/advisory-banner.js" defer></script>
+  <script src="assets/js/global-search.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
