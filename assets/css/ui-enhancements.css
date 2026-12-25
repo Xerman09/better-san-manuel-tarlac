@@ -394,7 +394,17 @@
   stroke: #0f5132;
   stroke-width: 1.4;
   cursor: pointer;
-  transition: fill 0.15s ease;
+  outline: none;
+  transition: fill 0.15s ease, stroke 0.15s ease, stroke-width 0.15s ease;
+}
+
+.brgy-poly:focus {
+  outline: none;
+}
+
+.brgy-poly:focus-visible {
+  stroke: #f5b82e;
+  stroke-width: 2.8;
 }
 
 .brgy-poly:hover {
@@ -403,18 +413,26 @@
 
 .brgy-poly.is-selected {
   fill: #146c43;
+  stroke: #ffd15c;
+  stroke-width: 2.4;
 }
 
 .brgy-label {
-  font-size: 9px;
+  font-size: 8px;
   font-weight: 700;
   fill: #0b2c1d;
+  paint-order: stroke;
+  stroke: rgba(238, 246, 241, 0.9);
+  stroke-width: 2.4px;
+  stroke-linejoin: round;
   pointer-events: none;
   text-anchor: middle;
 }
 
 .brgy-poly.is-selected + .brgy-label {
   fill: #ffffff;
+  stroke: #0a3622;
+  stroke-width: 2.8px;
 }
 
 /* GIS Controls */
