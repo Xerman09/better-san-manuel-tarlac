@@ -2,7 +2,7 @@
 
 An open, zero-framework, volunteer-built civic portal for the **Municipality of San Manuel, Tarlac** (Central Luzon / Region III · ZIP `2309` · PSGC `0306914000` · 15 Official Barangays).
 
-- **Live Domain:** [bettersanmanueltarlac.org](https://bettersanmanueltarlac.org)
+- **Live Domain:** [sanmanuel.bettertarlac.org](https://sanmanuel.bettertarlac.org)
 - **Official LGU Website:** [sanmanueltarlac.gov.ph](https://sanmanueltarlac.gov.ph)
 - **Official LGU Facebook:** [facebook.com/LGUSanManuelTarlac](https://www.facebook.com/LGUSanManuelTarlac)
 - **Cost to the People of San Manuel, Tarlac:** **₱0**
@@ -28,5 +28,5 @@ node scripts/generate_sanmanueltarlac_logo.js
 node scripts/sync-san-manuel-tarlac-news.js
 
 # Sync canonical domain, sitemap.xml, and robots.txt
-node scripts/sync-seo-domain.js https://bettersanmanueltarlac.org
+node scripts/sync-seo-domain.js https://sanmanuel.bettertarlac.org
 ```

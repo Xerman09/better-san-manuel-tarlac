@@ -1,6 +1,6 @@
 # AGENTS.md — BetterSanManuel (Municipality of San Manuel, Tarlac)
 
-This repository powers **BetterSanManuel** (`bettersanmanueltarlac.org`), an open, zero-framework civic portal for the **Municipality of San Manuel, Tarlac** (Central Luzon / Region III, ZIP `2309`, PSGC `0306914000`, 15 official barangays).
+This repository powers **BetterSanManuel** (`sanmanuel.bettertarlac.org`), an open, zero-framework civic portal for the **Municipality of San Manuel, Tarlac** (Central Luzon / Region III, ZIP `2309`, PSGC `0306914000`, 15 official barangays).
 
 ## Core Engineering & Civic Data Rules
 
