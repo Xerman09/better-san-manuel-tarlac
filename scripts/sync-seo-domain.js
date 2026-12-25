@@ -5,18 +5,18 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const rawOrigin = process.argv[2] || 'https://bettersanmanueltarlac.org';
+const rawOrigin = process.argv[2] || 'https://sanmanuel.bettertarlac.org';
 const origin = rawOrigin.replace(/\/+$/, '');
 
 if (!/^https:\/\/[a-z0-9.-]+$/i.test(origin)) {
-  console.error('Usage: node scripts/sync-seo-domain.js https://bettersanmanueltarlac.org');
+  console.error('Usage: node scripts/sync-seo-domain.js https://sanmanuel.bettertarlac.org');
   process.exit(1);
 }
 
 // 1. Update index.html canonical, OG, Twitter, and JSON-LD URLs
 const indexPath = path.join(ROOT, 'index.html');
 let html = fs.readFileSync(indexPath, 'utf8');
-html = html.replace(/https:\/\/bettersanmanueltarlac\.org/g, origin);
+html = html.replace(/https:\/\/(?:bettersanmanueltarlac\.org|sanmanuel\.bettertarlac\.org)/g, origin);
 fs.writeFileSync(indexPath, html, 'utf8');
 
 // 2. Generate sitemap.xml

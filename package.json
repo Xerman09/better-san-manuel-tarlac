@@ -7,12 +7,12 @@
     "type": "git",
     "url": "https://github.com/Xerman09/better-san-manuel-tarlac.git"
   },
-  "homepage": "https://bettersanmanueltarlac.org",
+  "homepage": "https://sanmanuel.bettertarlac.org",
   "scripts": {
     "verify": "node scripts/verify-pr-gate.js",
     "generate:logo": "node scripts/generate_sanmanueltarlac_logo.js",
     "sync:news": "node scripts/sync-san-manuel-tarlac-news.js",
-    "sync:seo": "node scripts/sync-seo-domain.js https://bettersanmanueltarlac.org"
+    "sync:seo": "node scripts/sync-seo-domain.js https://sanmanuel.bettertarlac.org"
   },
   "keywords": [
     "san-manuel-tarlac",

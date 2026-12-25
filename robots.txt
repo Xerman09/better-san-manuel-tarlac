@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bettersanmanueltarlac.org/sitemap.xml
+Sitemap: https://sanmanuel.bettertarlac.org/sitemap.xml
