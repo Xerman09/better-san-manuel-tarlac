@@ -295,33 +295,33 @@
     {
       "name": "San Manuel Town Hall",
       "category": "Municipal Gov",
-      "lat": 15.7989,
-      "lon": 120.6068,
+      "lat": 15.79939,
+      "lon": 120.60718,
       "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "phone": "(045) 606-0372"
     },
     {
       "name": "San Manuel Police Station (PNP)",
       "category": "Municipal Gov",
-      "lat": 15.7993,
-      "lon": 120.6065,
-      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79963,
+      "lon": 120.60728,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "phone": "0998-598-5492"
     },
     {
       "name": "San Manuel Police Sub Station",
       "category": "Municipal Gov",
-      "lat": 15.822,
-      "lon": 120.601,
-      "address": "MacArthur Highway North Corridor, San Manuel, Tarlac",
+      "lat": 15.82637,
+      "lon": 120.60591,
+      "address": "MacArthur Highway, Brgy. Legaspi, San Manuel, Tarlac 2309",
       "phone": "0999-805-2045"
     },
     {
       "name": "San Manuel Fire Station (BFP)",
       "category": "Municipal Gov",
-      "lat": 15.7984,
-      "lon": 120.6072,
-      "address": "Civic Complex, Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79939,
+      "lon": 120.60718,
+      "address": "Civic Complex, MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "phone": "0923-422-8868"
     },
     {
@@ -447,81 +447,81 @@
     {
       "name": "Rural Health Unit — San Manuel, Tarlac",
       "category": "Health / Clinic",
-      "lat": 15.7986,
-      "lon": 120.6064,
-      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79939,
+      "lon": 120.60718,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "phone": "0919-009-6354"
     },
     {
       "name": "San Manuel National High School",
       "category": "Schools",
-      "lat": 15.8012,
-      "lon": 120.6062,
-      "address": "San Manuel, Tarlac",
+      "lat": 15.80444,
+      "lon": 120.60976,
+      "address": "Brgy. San Miguel / Santa Maria, San Manuel, Tarlac 2309",
       "notes": "Public Secondary School"
     },
     {
       "name": "Gabaldon Central Elementary School",
       "category": "Schools",
-      "lat": 15.7996,
-      "lon": 120.6074,
-      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79983,
+      "lon": 120.60807,
+      "address": "Diza Street, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "notes": "Historic Gabaldon Heritage Schoolhouse"
     },
     {
       "name": "San Manuel Elementary School",
       "category": "Schools",
-      "lat": 15.7981,
-      "lon": 120.6081,
-      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79226,
+      "lon": 120.60619,
+      "address": "MacArthur Highway, San Manuel, Tarlac 2309",
       "notes": "Public Elementary School"
     },
     {
       "name": "San Felipe Elementary School",
       "category": "Schools",
-      "lat": 15.8246,
-      "lon": 120.5994,
-      "address": "Brgy. San Felipe, San Manuel, Tarlac",
+      "lat": 15.82393,
+      "lon": 120.5991,
+      "address": "MacArthur Highway, Brgy. San Felipe, San Manuel, Tarlac 2309",
       "notes": "Public Elementary School"
     },
     {
       "name": "Our Lady of Remedies Parish",
       "category": "Landmarks",
-      "lat": 15.7991,
-      "lon": 120.6076,
-      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79671,
+      "lon": 120.6068,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "notes": "Historic Catholic Parish Church"
     },
     {
       "name": "San Manuel Cultural Center",
       "category": "Landmarks",
-      "lat": 15.7987,
-      "lon": 120.6071,
-      "address": "Civic Complex, Brgy. Poblacion, San Manuel, Tarlac",
+      "lat": 15.79909,
+      "lon": 120.60799,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "notes": "Civic Events & Mais Festival Venue"
     },
     {
       "name": "San Manuel Public Market",
       "category": "Landmarks",
-      "lat": 15.7972,
-      "lon": 120.6061,
-      "address": "MacArthur Highway, San Manuel, Tarlac",
+      "lat": 15.7989,
+      "lon": 120.6068,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
       "notes": "Bagong Palengke & Agricultural Trade Center"
     },
     {
       "name": "San Manuel Memorial Park",
       "category": "Landmarks",
-      "lat": 15.8035,
-      "lon": 120.6089,
-      "address": "San Manuel, Tarlac",
+      "lat": 15.78865,
+      "lon": 120.60136,
+      "address": "Brgy. Colubot / Poblacion, San Manuel, Tarlac 2309",
       "notes": "Municipal Memorial Grounds"
     },
     {
       "name": "Cresencia's Farm Resorts",
       "category": "Landmarks",
-      "lat": 15.8142,
-      "lon": 120.6025,
-      "address": "San Manuel, Tarlac",
+      "lat": 15.80353,
+      "lon": 120.60915,
+      "address": "MacArthur Highway, San Manuel, Tarlac 2309",
       "notes": "Agri-Tourism & Leisure Destination"
     }
   ]

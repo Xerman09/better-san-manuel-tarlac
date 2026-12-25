@@ -12,7 +12,7 @@ const QUERY = '"San Manuel, Tarlac" -Pangasinan -Isabela -"Tarlac City"';
 const RSS_URL = `https://news.google.com/rss/search?q=${encodeURIComponent(QUERY)}&hl=en-PH&gl=PH&ceid=PH:en`;
 const OUT_FILE = path.resolve(__dirname, '..', 'data', 'news-headlines.json');
 
-const BLOCKLIST = /(pangasinan|isabela|tarlac city|san roque|guiset|asingan|rosales|villasis|santo tomas|solano|nueva vizcaya)/i;
+const BLOCKLIST = /(pangasinan|isabela|tarlac city|san roque|guiset|asingan|rosales|villasis|santo tomas|solano|nueva vizcaya|accuweather|weather forecast)/i;
 
 function decodeXml(str) {
   return String(str || '')
@@ -36,7 +36,7 @@ function parseItems(xml) {
 
     if (!title || !link) continue;
     if (BLOCKLIST.test(title) || BLOCKLIST.test(source)) continue;
-    if (!/san manuel/i.test(title) && !/tarlac/i.test(title)) continue;
+    if (!/san manuel|tesoro/i.test(title)) continue;
 
     // Strip trailing " - Source" from Google News title if redundant
     const cleanTitle = source && title.endsWith(` - ${source}`)
