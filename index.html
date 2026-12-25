@@ -230,7 +230,66 @@
     </div>
   </div>
 
-  <main id="main-content"></main>
+  <main id="main-content">
+    <!-- Hero Banner (.home-hero-v2) -->
+    <section class="home-hero-v2" aria-labelledby="hero-title">
+      <div class="hero-landmark-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-eyebrow">
+              <i class="bi bi-compass-fill" aria-hidden="true"></i>
+              <span data-i18n="hero-eyebrow">Municipality of San Manuel, Tarlac · Region III · ZIP 2309</span>
+            </div>
+            <h1 id="hero-title" data-i18n="hero-welcome">Welcome to San Manuel, Tarlac</h1>
+            <p class="hero-subtitle" data-i18n="hero-subtitle">
+              Logistics Hub of the North — the northernmost gateway of Tarlac Province. Explore verified citizen services, 15-barangay open data, BLGF fiscal transparency, and live emergency hotlines.
+            </p>
+
+            <form id="hero-quick-search" class="hero-search-form" role="search" aria-label="Quick search San Manuel services">
+              <label for="hero-search-input" class="sr-only">Search San Manuel services, barangays, or offices</label>
+              <input
+                type="search"
+                id="hero-search-input"
+                placeholder="Search services, barangays (e.g., San Felipe), or hotlines..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-primary" style="padding: 0.55rem 1.05rem;">
+                <i class="bi bi-search" aria-hidden="true"></i>
+                Search
+              </button>
+            </form>
+
+            <div class="hero-ctas">
+              <a href="#municipal-services-gateway" class="btn btn-gold">
+                <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+                <span data-i18n="hero-cta-services">Explore Services</span>
+              </a>
+              <a href="#transparency-dashboard" class="btn btn-outline-light">
+                <i class="bi bi-bar-chart-line-fill" aria-hidden="true"></i>
+                <span data-i18n="hero-cta-transparency">Public Transparency</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-quick-card" aria-label="San Manuel, Tarlac Verified Snapshot">
+            <h2>
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Verified Municipal Profile
+            </h2>
+            <ul class="hero-quick-facts">
+              <li><span>Motto</span><strong>Sulong pa, Bagong San Manuel!</strong></li>
+              <li><span>PSGC / ISO</span><strong class="tabular-nums">0306914000 · PH-TAR</strong></li>
+              <li><span>Population (PSA 2024)</span><strong class="tabular-nums">29,693 (15 Barangays)</strong></li>
+              <li><span>Income Class</span><strong>1st Class (DOF DO 074-2024)</strong></li>
+              <li><span>Legislative District</span><strong>1st District of Tarlac</strong></li>
+              <li><span>Registered Voters</span><strong class="tabular-nums">18,075 (COMELEC 2025)</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Ctrl+K Global Search Modal -->
   <div id="global-search-modal" class="search-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
