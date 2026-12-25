@@ -20,4 +20,24 @@
       }
     });
   }
+
+  // Landmark category filter pills
+  const landmarkButtons = document.querySelectorAll('[data-landmark-filter]');
+  const landmarkCards = document.querySelectorAll('[data-landmark-cat]');
+  if (landmarkButtons.length && landmarkCards.length) {
+    landmarkButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-landmark-filter') || 'all';
+        landmarkButtons.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        landmarkCards.forEach((card) => {
+          const cat = card.getAttribute('data-landmark-cat');
+          card.hidden = filter !== 'all' && cat !== filter;
+        });
+      });
+    });
+  }
 })();

@@ -987,6 +987,192 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.5: Landmarks & Points of Interest (.landmarks-section) -->
+    <section id="landmarks-section" class="section landmarks-section" aria-labelledby="landmarks-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-camera-fill" aria-hidden="true"></i>
+            Civic Heritage &amp; Local Pride
+          </span>
+          <h2 id="landmarks-title" class="section-title">Landmarks &amp; Points of Interest</h2>
+          <p class="section-lead">
+            Explore San Manuel&rsquo;s civic centers, heritage structures, faith landmarks, and agricultural trade hubs along MacArthur Highway.
+          </p>
+        </div>
+
+        <!-- Featured Split-Layout Heritage Card -->
+        <article class="card featured-landmark">
+          <img
+            src="assets/images/landmarks/san-manuel-town-hall.jpg"
+            alt="San Manuel Town Hall and Civic Complex along MacArthur Highway, Poblacion, San Manuel, Tarlac"
+            width="960"
+            height="640"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="featured-landmark-body">
+            <span class="section-kicker">Featured Civic Landmark</span>
+            <h3 style="margin: 0.45rem 0 0.5rem; font-size: 1.45rem;">San Manuel Town Hall &amp; Civic Complex</h3>
+            <p style="color: var(--text-secondary); margin: 0 0 1rem;">
+              Seat of municipal governance for the 1st Class Municipality of San Manuel, Tarlac, located along MacArthur Highway in Brgy. Poblacion (ZIP 2309). Houses the Office of the Mayor, Sangguniang Bayan, and frontline citizen service windows.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=San+Manuel+Town+Hall,+San+Manuel,+Tarlac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> View on Google Maps
+            </a>
+          </div>
+        </article>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills" id="landmark-filter-pills" role="group" aria-label="Filter landmarks by category" style="margin-bottom: 1.25rem;">
+          <button type="button" class="filter-pill active" data-landmark-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-landmark-filter="heritage-civic" aria-pressed="false">Heritage &amp; Civic</button>
+          <button type="button" class="filter-pill" data-landmark-filter="faith-culture" aria-pressed="false">Faith &amp; Culture</button>
+          <button type="button" class="filter-pill" data-landmark-filter="commerce-leisure" aria-pressed="false">Commerce &amp; Leisure</button>
+        </div>
+
+        <div class="grid-3" id="landmarks-grid">
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/san-manuel-cultural-center.jpg"
+              alt="San Manuel Cultural Center, San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">San Manuel Cultural Center</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Primary civic auditorium and community assembly venue in Brgy. Poblacion.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Manuel+Cultural+Center,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/gabaldon-central-school.jpg"
+              alt="Gabaldon Central Elementary School vicinity, San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Gabaldon Central Elementary School</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Historic public central school serving generations of San Manuel learners.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Gabaldon+Central+Elementary+School,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="faith-culture">
+            <img
+              src="assets/images/landmarks/our-lady-of-remedies-parish.jpg"
+              alt="Our Lady of Remedies Parish Church, San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Faith &amp; Culture</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Our Lady of Remedies Parish</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Historic Catholic parish church in the heart of Poblacion, San Manuel.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Remedies+Parish,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="faith-culture">
+            <img
+              src="assets/images/landmarks/mais-festival-grounds.jpg"
+              alt="Cornfields and Mais Festival agricultural heritage in San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Faith &amp; Culture</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Mais Festival Grounds</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Annual February harvest celebration honoring San Manuel&rsquo;s golden corn farming heritage.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Manuel+Town+Plaza,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="commerce-leisure">
+            <img
+              src="assets/images/landmarks/san-manuel-public-market.jpg"
+              alt="Bagong Palengke San Manuel Public Market, San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Commerce &amp; Leisure</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">San Manuel Public Market</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Modernized Bagong Palengke serving northern Tarlac&rsquo;s agricultural commerce and logistics.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Manuel+Public+Market,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="commerce-leisure">
+            <img
+              src="assets/images/landmarks/cresencias-farm-resorts.svg"
+              alt="Cresencia's Farm Resorts in San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Commerce &amp; Leisure</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Cresencia&rsquo;s Farm Resorts</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Local agri-tourism and family leisure destination in San Manuel, Tarlac.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Cresencia+Farm+Resorts,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/san-manuel-memorial-park.svg"
+              alt="San Manuel Memorial Park, San Manuel, Tarlac"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">San Manuel Memorial Park</h3>
+              <p style="margin: 0; font-size: 0.88rem; color: var(--text-secondary);">Peaceful municipal memorial grounds serving San Manuel families.</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=San+Manuel+Memorial+Park,+San+Manuel,+Tarlac" target="_blank" rel="noopener noreferrer" style="margin-top: auto; font-weight: 700; font-size: 0.85rem;">
+                Google Maps &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
