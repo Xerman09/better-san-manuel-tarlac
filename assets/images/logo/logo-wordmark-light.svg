@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" role="img" aria-label="BetterSanManuel — San Manuel, Tarlac">
+  <g>
+  <defs>
+    <linearGradient id="sm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d4a2e" />
+      <stop offset="100%" stop-color="#198754" />
+    </linearGradient>
+    <linearGradient id="sm-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffd15c" />
+      <stop offset="100%" stop-color="#e59a12" />
+    </linearGradient>
+  </defs>
+  <!-- Shield / Gateway Base -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#sm-bg)" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+  <!-- Northern Highway Gateway Chevron (MacArthur Hwy North) -->
+  <path d="M16 44 L32 28 L48 44" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.92" />
+  <path d="M22 48 L32 38 L42 48" fill="none" stroke="url(#sm-gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Stylized Geometric Golden Corn Kernel Triad (Mais Festival Heritage) -->
+  <polygon points="32,12 37.5,20.5 32,27 26.5,20.5" fill="url(#sm-gold)" />
+  <circle cx="22.5" cy="24.5" r="3.4" fill="#ffd15c" opacity="0.95" />
+  <circle cx="41.5" cy="24.5" r="3.4" fill="#ffd15c" opacity="0.95" />
+</g>
+  <text x="74" y="34" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Better<tspan fill="#ffd15c">SanManuel</tspan></text>
+  <text x="75" y="51" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#b7d7c7" letter-spacing="0.8">SAN MANUEL, TARLAC · ZIP 2309</text>
+</svg>
