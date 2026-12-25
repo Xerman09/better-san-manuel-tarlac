@@ -204,6 +204,32 @@
     </div>
   </header>
 
+  <!-- Real-Time Info Bar -->
+  <div class="info-bar" role="region" aria-label="Live San Manuel Time, Weather, and Exchange Rates">
+    <div class="container info-bar-inner">
+      <div class="info-bar-group">
+        <span class="info-chip tabular-nums">
+          <i class="bi bi-clock" aria-hidden="true"></i>
+          <span id="info-bar-clock">Loading PHT...</span>
+        </span>
+        <span class="info-chip tabular-nums">
+          <i class="bi bi-cloud-sun" aria-hidden="true"></i>
+          <span id="info-bar-weather">San Manuel, Tarlac: Loading weather...</span>
+        </span>
+      </div>
+      <div class="info-bar-group">
+        <span class="info-chip tabular-nums">
+          <i class="bi bi-currency-exchange" aria-hidden="true"></i>
+          <span id="info-bar-fx">FX: Loading PHP rates...</span>
+        </span>
+        <span class="info-chip">
+          <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+          15.7975° N, 120.6072° E · ZIP 2309
+        </span>
+      </div>
+    </div>
+  </div>
+
   <main id="main-content"></main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -227,6 +253,7 @@
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
+  <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
