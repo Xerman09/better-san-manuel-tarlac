@@ -796,6 +796,49 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.2: Municipal Geospatial Directory (#gis-directory) -->
+    <section id="gis-directory" class="section section--alt" aria-labelledby="gis-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-layers-fill" aria-hidden="true"></i>
+            Interactive GIS &amp; Facilities
+          </span>
+          <h2 id="gis-title" class="section-title">Municipal Geospatial Directory</h2>
+          <p class="section-lead">
+            Locate municipal offices, all 15 barangay halls, RHU San Manuel, public schools, and civic landmarks inside San Manuel&rsquo;s verified OSM municipal boundary.
+          </p>
+        </div>
+
+        <div id="gis-directory-box" class="card">
+          <div class="gis-toolbar">
+            <input
+              type="search"
+              id="gis-search-input"
+              class="gis-search-input"
+              placeholder="Filter facilities, barangay halls, schools..."
+              aria-label="Filter GIS facilities"
+            />
+            <div id="gis-category-pills" class="filter-pills" role="group" aria-label="GIS category filters"></div>
+            <div style="display: flex; align-items: center; gap: 0.75rem; font-size: 0.84rem;">
+              <label style="display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer;">
+                <input type="checkbox" id="gis-toggle-boundary" checked />
+                Municipal Boundary
+              </label>
+              <button type="button" id="gis-fullscreen-btn" class="btn btn-outline" style="padding: 0.35rem 0.75rem; font-size: 0.8rem;">
+                <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i> Fullscreen
+              </button>
+            </div>
+          </div>
+
+          <div class="two-pane-map">
+            <div id="gis-poi-list" class="project-list" aria-label="San Manuel facilities list"></div>
+            <div id="gis-leaflet-map" class="map-canvas" aria-label="San Manuel Municipal GIS Map"></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -823,6 +866,7 @@
   <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/transparency-dashboard.js" defer></script>
   <script src="assets/js/barangay-explorer.js" defer></script>
+  <script src="assets/js/gis-explorer.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

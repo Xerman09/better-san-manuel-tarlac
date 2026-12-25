@@ -1,0 +1,528 @@
+{
+  "municipality": "San Manuel, Tarlac",
+  "psgc": "0306914000",
+  "center": [
+    15.7975,
+    120.6072
+  ],
+  "categories": [
+    "Municipal Gov",
+    "Barangay",
+    "Health / Clinic",
+    "Schools",
+    "Landmarks"
+  ],
+  "boundary": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          120.5724469,
+          15.8235795
+        ],
+        [
+          120.5748938,
+          15.8191541
+        ],
+        [
+          120.5788698,
+          15.8118475
+        ],
+        [
+          120.5819955,
+          15.8055806
+        ],
+        [
+          120.5842034,
+          15.798731
+        ],
+        [
+          120.5967563,
+          15.7858026
+        ],
+        [
+          120.6207677,
+          15.7731557
+        ],
+        [
+          120.6232993,
+          15.7749662
+        ],
+        [
+          120.6232223,
+          15.775572
+        ],
+        [
+          120.6232148,
+          15.7756289
+        ],
+        [
+          120.6216323,
+          15.7778719
+        ],
+        [
+          120.6198339,
+          15.780373
+        ],
+        [
+          120.6186632,
+          15.7975254
+        ],
+        [
+          120.616916,
+          15.8055681
+        ],
+        [
+          120.6189716,
+          15.8096639
+        ],
+        [
+          120.61897,
+          15.8110382
+        ],
+        [
+          120.6185755,
+          15.8116512
+        ],
+        [
+          120.617401,
+          15.8125957
+        ],
+        [
+          120.6169156,
+          15.8138511
+        ],
+        [
+          120.6115741,
+          15.8171016
+        ],
+        [
+          120.61157,
+          15.818979
+        ],
+        [
+          120.6113005,
+          15.8211067
+        ],
+        [
+          120.6110685,
+          15.8238428
+        ],
+        [
+          120.6109115,
+          15.8246344
+        ],
+        [
+          120.6103027,
+          15.8277697
+        ],
+        [
+          120.6082159,
+          15.8344635
+        ],
+        [
+          120.6076661,
+          15.8363601
+        ],
+        [
+          120.607194,
+          15.8383599
+        ],
+        [
+          120.6070127,
+          15.8387778
+        ],
+        [
+          120.6069611,
+          15.8388934
+        ],
+        [
+          120.6069511,
+          15.8389173
+        ],
+        [
+          120.6067139,
+          15.8394746
+        ],
+        [
+          120.6041215,
+          15.8437696
+        ],
+        [
+          120.60362,
+          15.8446108
+        ],
+        [
+          120.6010383,
+          15.8484593
+        ],
+        [
+          120.5986512,
+          15.8513517
+        ],
+        [
+          120.5980128,
+          15.8523935
+        ],
+        [
+          120.5980128,
+          15.8524457
+        ],
+        [
+          120.5973396,
+          15.8529643
+        ],
+        [
+          120.5956793,
+          15.8567881
+        ],
+        [
+          120.5950302,
+          15.8595334
+        ],
+        [
+          120.5944477,
+          15.8609463
+        ],
+        [
+          120.5915704,
+          15.8679251
+        ],
+        [
+          120.5914306,
+          15.8682643
+        ],
+        [
+          120.5906368,
+          15.871029
+        ],
+        [
+          120.5899179,
+          15.8735326
+        ],
+        [
+          120.5894061,
+          15.8751499
+        ],
+        [
+          120.5884216,
+          15.8782605
+        ],
+        [
+          120.58822,
+          15.8789836
+        ],
+        [
+          120.5881608,
+          15.8781185
+        ],
+        [
+          120.5881101,
+          15.8775624
+        ],
+        [
+          120.5880499,
+          15.877316
+        ],
+        [
+          120.5874181,
+          15.8747297
+        ],
+        [
+          120.5872365,
+          15.8741082
+        ],
+        [
+          120.5865277,
+          15.8716822
+        ],
+        [
+          120.5858454,
+          15.8693469
+        ],
+        [
+          120.5851214,
+          15.8668686
+        ],
+        [
+          120.582344,
+          15.8573615
+        ],
+        [
+          120.5794358,
+          15.8474065
+        ],
+        [
+          120.5790335,
+          15.8434045
+        ],
+        [
+          120.5785212,
+          15.8395514
+        ],
+        [
+          120.5785131,
+          15.8394901
+        ],
+        [
+          120.5759892,
+          15.833901
+        ],
+        [
+          120.5746968,
+          15.8308569
+        ],
+        [
+          120.5741105,
+          15.8294759
+        ],
+        [
+          120.5735242,
+          15.8280949
+        ],
+        [
+          120.5725908,
+          15.8248538
+        ],
+        [
+          120.5724469,
+          15.8235795
+        ]
+      ]
+    ]
+  },
+  "pois": [
+    {
+      "name": "San Manuel Town Hall",
+      "category": "Municipal Gov",
+      "lat": 15.7989,
+      "lon": 120.6068,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac 2309",
+      "phone": "(045) 606-0372"
+    },
+    {
+      "name": "San Manuel Police Station (PNP)",
+      "category": "Municipal Gov",
+      "lat": 15.7993,
+      "lon": 120.6065,
+      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "phone": "0998-598-5492"
+    },
+    {
+      "name": "San Manuel Police Sub Station",
+      "category": "Municipal Gov",
+      "lat": 15.822,
+      "lon": 120.601,
+      "address": "MacArthur Highway North Corridor, San Manuel, Tarlac",
+      "phone": "0999-805-2045"
+    },
+    {
+      "name": "San Manuel Fire Station (BFP)",
+      "category": "Municipal Gov",
+      "lat": 15.7984,
+      "lon": 120.6072,
+      "address": "Civic Complex, Brgy. Poblacion, San Manuel, Tarlac",
+      "phone": "0923-422-8868"
+    },
+    {
+      "name": "Barangay Hall — Colubot",
+      "category": "Barangay",
+      "lat": 15.7906,
+      "lon": 120.6042,
+      "address": "Brgy. Colubot, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,227 · 2025 Voters: 821"
+    },
+    {
+      "name": "Barangay Hall — Lanat",
+      "category": "Barangay",
+      "lat": 15.7931,
+      "lon": 120.6067,
+      "address": "Brgy. Lanat, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,377 · 2025 Voters: 1,536"
+    },
+    {
+      "name": "Barangay Hall — Legaspi",
+      "category": "Barangay",
+      "lat": 15.8195,
+      "lon": 120.6062,
+      "address": "Brgy. Legaspi, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,816 · 2025 Voters: 1,622"
+    },
+    {
+      "name": "Barangay Hall — Mangandingay",
+      "category": "Barangay",
+      "lat": 15.8125,
+      "lon": 120.5813,
+      "address": "Brgy. Mangandingay, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,414 · 2025 Voters: 884"
+    },
+    {
+      "name": "Barangay Hall — Matarannoc",
+      "category": "Barangay",
+      "lat": 15.7763,
+      "lon": 120.6186,
+      "address": "Brgy. Matarannoc, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,223 · 2025 Voters: 723"
+    },
+    {
+      "name": "Barangay Hall — Pacpaco",
+      "category": "Barangay",
+      "lat": 15.7734,
+      "lon": 120.6079,
+      "address": "Brgy. Pacpaco, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,540 · 2025 Voters: 938"
+    },
+    {
+      "name": "Barangay Hall — Poblacion",
+      "category": "Barangay",
+      "lat": 15.7989,
+      "lon": 120.6068,
+      "address": "Brgy. Poblacion, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,585 · 2025 Voters: 1,072"
+    },
+    {
+      "name": "Barangay Hall — Salcedo",
+      "category": "Barangay",
+      "lat": 15.8552,
+      "lon": 120.6007,
+      "address": "Brgy. Salcedo, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,579 · 2025 Voters: 1,501"
+    },
+    {
+      "name": "Barangay Hall — San Agustin",
+      "category": "Barangay",
+      "lat": 15.8389,
+      "lon": 120.6045,
+      "address": "Brgy. San Agustin, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,360 · 2025 Voters: 1,430"
+    },
+    {
+      "name": "Barangay Hall — San Felipe",
+      "category": "Barangay",
+      "lat": 15.8246,
+      "lon": 120.5994,
+      "address": "Brgy. San Felipe, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 3,119 · 2025 Voters: 1,880"
+    },
+    {
+      "name": "Barangay Hall — San Jacinto",
+      "category": "Barangay",
+      "lat": 15.8084,
+      "lon": 120.6157,
+      "address": "Brgy. San Jacinto, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,365 · 2025 Voters: 820"
+    },
+    {
+      "name": "Barangay Hall — San Miguel",
+      "category": "Barangay",
+      "lat": 15.8047,
+      "lon": 120.6074,
+      "address": "Brgy. San Miguel, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,547 · 2025 Voters: 1,528"
+    },
+    {
+      "name": "Barangay Hall — San Narciso",
+      "category": "Barangay",
+      "lat": 15.8353,
+      "lon": 120.5877,
+      "address": "Brgy. San Narciso, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,737 · 2025 Voters: 1,044"
+    },
+    {
+      "name": "Barangay Hall — San Vicente",
+      "category": "Barangay",
+      "lat": 15.7801,
+      "lon": 120.6049,
+      "address": "Brgy. San Vicente, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 2,047 · 2025 Voters: 1,151"
+    },
+    {
+      "name": "Barangay Hall — Santa Maria",
+      "category": "Barangay",
+      "lat": 15.7976,
+      "lon": 120.6099,
+      "address": "Brgy. Santa Maria, San Manuel, Tarlac 2309",
+      "notes": "PSA 2024 Pop: 1,757 · 2025 Voters: 1,125"
+    },
+    {
+      "name": "Rural Health Unit — San Manuel, Tarlac",
+      "category": "Health / Clinic",
+      "lat": 15.7986,
+      "lon": 120.6064,
+      "address": "MacArthur Highway, Brgy. Poblacion, San Manuel, Tarlac",
+      "phone": "0919-009-6354"
+    },
+    {
+      "name": "San Manuel National High School",
+      "category": "Schools",
+      "lat": 15.8012,
+      "lon": 120.6062,
+      "address": "San Manuel, Tarlac",
+      "notes": "Public Secondary School"
+    },
+    {
+      "name": "Gabaldon Central Elementary School",
+      "category": "Schools",
+      "lat": 15.7996,
+      "lon": 120.6074,
+      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "notes": "Historic Gabaldon Heritage Schoolhouse"
+    },
+    {
+      "name": "San Manuel Elementary School",
+      "category": "Schools",
+      "lat": 15.7981,
+      "lon": 120.6081,
+      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "notes": "Public Elementary School"
+    },
+    {
+      "name": "San Felipe Elementary School",
+      "category": "Schools",
+      "lat": 15.8246,
+      "lon": 120.5994,
+      "address": "Brgy. San Felipe, San Manuel, Tarlac",
+      "notes": "Public Elementary School"
+    },
+    {
+      "name": "Our Lady of Remedies Parish",
+      "category": "Landmarks",
+      "lat": 15.7991,
+      "lon": 120.6076,
+      "address": "Brgy. Poblacion, San Manuel, Tarlac",
+      "notes": "Historic Catholic Parish Church"
+    },
+    {
+      "name": "San Manuel Cultural Center",
+      "category": "Landmarks",
+      "lat": 15.7987,
+      "lon": 120.6071,
+      "address": "Civic Complex, Brgy. Poblacion, San Manuel, Tarlac",
+      "notes": "Civic Events & Mais Festival Venue"
+    },
+    {
+      "name": "San Manuel Public Market",
+      "category": "Landmarks",
+      "lat": 15.7972,
+      "lon": 120.6061,
+      "address": "MacArthur Highway, San Manuel, Tarlac",
+      "notes": "Bagong Palengke & Agricultural Trade Center"
+    },
+    {
+      "name": "San Manuel Memorial Park",
+      "category": "Landmarks",
+      "lat": 15.8035,
+      "lon": 120.6089,
+      "address": "San Manuel, Tarlac",
+      "notes": "Municipal Memorial Grounds"
+    },
+    {
+      "name": "Cresencia's Farm Resorts",
+      "category": "Landmarks",
+      "lat": 15.8142,
+      "lon": 120.6025,
+      "address": "San Manuel, Tarlac",
+      "notes": "Agri-Tourism & Leisure Destination"
+    }
+  ]
+}
