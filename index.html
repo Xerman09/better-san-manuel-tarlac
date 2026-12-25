@@ -570,6 +570,168 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 2.5: Transparency Dashboard -->
+    <section id="transparency-dashboard" class="section section--alt transparency-dashboard-section" aria-labelledby="transparency-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-bar-chart-steps" aria-hidden="true"></i>
+            Open Fiscal &amp; Infrastructure Data
+          </span>
+          <h2 id="transparency-title" class="section-title">Public Transparency Dashboard</h2>
+          <p class="section-lead">
+            Verified CY 2024 DOF/BLGF fiscal accounts, PhilGEPS procurement disclosures, DPWH Tarlac 1st DEO infrastructure corridors, and COA Annual Audit Reports for San Manuel, Tarlac.
+          </p>
+        </div>
+
+        <!-- BLGF CY 2024 KPI Strip -->
+        <div class="kpi-strip" role="list" aria-label="BLGF CY 2024 Fiscal Summary">
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">CY 2024 Revenue</span>
+            <strong class="stat-value tabular-nums">₱294.05M</strong>
+            <span class="stat-source">₱294,052,443.48 · BLGF CY 2024</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">CY 2024 Expenditure</span>
+            <strong class="stat-value tabular-nums">₱238.13M</strong>
+            <span class="stat-source">₱238,129,480.89 · BLGF CY 2024</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">Total Assets</span>
+            <strong class="stat-value tabular-nums">₱825.49M</strong>
+            <span class="stat-source">₱825,488,951.40 · BLGF CY 2024</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">Total Liabilities</span>
+            <strong class="stat-value tabular-nums">₱177.55M</strong>
+            <span class="stat-source">₱177,546,093.85 · BLGF CY 2024</span>
+          </article>
+        </div>
+
+        <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0 0 1.25rem;">
+          <strong>Tracked Entities:</strong> Municipality of San Manuel &middot; SMWS / Moncada Water District &middot; 15 Component Barangays &nbsp;|&nbsp;
+          <strong>Poverty Incidence (PSA 2023):</strong> 11.84%
+        </p>
+
+        <div class="tab-bar" role="tablist" aria-label="Transparency categories">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-trans-tab="budget">
+            <i class="bi bi-pie-chart-fill" aria-hidden="true"></i> BLGF Fiscal Summary
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="procurement">
+            <i class="bi bi-file-earmark-check-fill" aria-hidden="true"></i> PhilGEPS &amp; Procurement
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="dpwh">
+            <i class="bi bi-signpost-split-fill" aria-hidden="true"></i> DPWH 1st DEO Map
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="coa">
+            <i class="bi bi-journal-check" aria-hidden="true"></i> COA Audit Reports
+          </button>
+        </div>
+
+        <!-- Tab 1: Budget -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="budget">
+          <h3 style="margin-top: 0;">DOF / BLGF CY 2024 Statement of Receipts &amp; Expenditures</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Under <strong>DOF Department Order No. 074-2024</strong> (effective November 5, 2024), the Municipality of San Manuel, Tarlac was elevated from 4th Class to <strong>1st Municipal Income Class</strong> based on sustained local revenue growth and fiscal capacity.
+          </p>
+          <div class="grid-2">
+            <div>
+              <ul style="margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; font-size: 0.92rem;">
+                <li><strong>Total Annual Revenue:</strong> ₱294,052,443.48</li>
+                <li><strong>Total Annual Expenditure:</strong> ₱238,129,480.89</li>
+                <li><strong>Net Operating Surplus:</strong> ₱55,922,962.59 (19.0% fiscal headroom)</li>
+              </ul>
+            </div>
+            <div>
+              <ul style="margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; font-size: 0.92rem;">
+                <li><strong>Total Assets:</strong> ₱825,488,951.40</li>
+                <li><strong>Total Liabilities:</strong> ₱177,546,093.85</li>
+                <li><strong>Net Equity Position:</strong> ₱647,942,857.55</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: PhilGEPS & Procurement -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="procurement" hidden>
+          <h3 style="margin-top: 0;">PhilGEPS Bids, Annual Procurement Plan &amp; Executive Orders</h3>
+          <p style="color: var(--text-secondary);">
+            Verify public biddings, award notices, and executive issuances directly from official national and municipal repositories:
+          </p>
+          <div class="grid-3">
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">PhilGEPS Opportunities</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Search active bids and contract awards for the Municipality of San Manuel, Tarlac.</p>
+              <a href="https://notices.philgeps.gov.ph" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                Open PhilGEPS <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </article>
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">CY 2025 Annual Procurement Plan</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Official municipal APP document published by LGU San Manuel.</p>
+              <a href="https://sanmanueltarlac.gov.ph/wp-content/uploads/2026/07/Annual-Procurement-Plan-2025.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                View APP PDF <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+              </a>
+            </article>
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">Executive Orders (S. 2026)</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Includes EO No. 20 and EO No. 26 (CDRAD launch), S. 2026, on the official LGU archive.</p>
+              <a href="https://sanmanueltarlac.gov.ph/executiveorders/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                Browse Executive Orders <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: DPWH 1st DEO Map -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="dpwh" hidden>
+          <h3 style="margin-top: 0;">DPWH Tarlac 1st DEO — Infrastructure Corridor Explorer</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Select a verified corridor to focus the map on San Manuel, Tarlac (15.7975° N, 120.6072° E).
+          </p>
+          <div class="two-pane-map">
+            <div id="dpwh-project-list" class="project-list" aria-label="Verified DPWH corridors"></div>
+            <div id="dpwh-leaflet-map" class="map-canvas" aria-label="DPWH Tarlac 1st DEO Leaflet Map"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: COA Audit Reports -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="coa" hidden>
+          <h3 style="margin-top: 0;">Commission on Audit (COA) Annual Audit Reports</h3>
+          <p style="color: var(--text-secondary);">
+            Path: <strong>COA Portal &rarr; Region III (Central Luzon) &rarr; Tarlac &rarr; Municipalities &rarr; San Manuel</strong>.
+          </p>
+          <div style="margin: 1rem 0;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>Public Audit Archive Coverage (Region III / Tarlac)</span>
+              <span>Official COA Repository</span>
+            </div>
+            <div style="height: 10px; background: var(--bg-subtle); border-radius: 999px; overflow: hidden;">
+              <div style="width: 100%; height: 100%; background: linear-gradient(90deg, var(--brand-forest), var(--brand-gold));"></div>
+            </div>
+          </div>
+          <details open style="border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 0.9rem 1rem; margin-bottom: 0.75rem;">
+            <summary style="font-weight: 700; cursor: pointer;">Municipality of San Manuel — Annual Audit Reports (AAR)</summary>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0.5rem 0 0.75rem;">
+              Access independent financial statements, audit opinions, and compliance observations directly from COA.
+            </p>
+            <a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Open COA Annual Audit Reports <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </details>
+          <details style="border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 0.9rem 1rem;">
+            <summary style="font-weight: 700; cursor: pointer;">Full Disclosure Policy (DILG FDP Portal)</summary>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0.5rem 0 0.75rem;">
+              Verify quarterly financial reports, 20% Development Fund utilization, and SEF reports via DILG FDP.
+            </p>
+            <a href="https://fdpp.dilg.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Visit DILG FDP Portal <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Ctrl+K Global Search Modal -->
@@ -590,10 +752,12 @@
     </div>
   </div>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
+  <script src="assets/js/transparency-dashboard.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
