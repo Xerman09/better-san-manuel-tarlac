@@ -10,7 +10,7 @@ An open, zero-framework, volunteer-built civic portal for the **Municipality of 
 ## Key Features
 
 - **Verified Municipal Data Only (`AGENTS.md` Rule #4):** Built exclusively from PSA 2024 & 2020 Censuses (`29,693` residents across 15 barangays), COMELEC May 12, 2025 results (`18,075` voters), DOF/BLGF CY 2024 fiscal accounts (`1st Class` under DOF DO 074-2024; `₱294.05M` revenue), DPWH Tarlac 1st DEO corridors, PNP, BFP, RHU, SMWS/Moncada WD, and TARELCO I.
-- **Interactive 15-Barangay Voronoi SVG Map & GIS Directory:** Clipped to San Manuel's verified OpenStreetMap municipal boundary with 29 categorized POIs.
+- **Interactive 15-Barangay Voronoi SVG Map & GIS Directory:** Clipped to San Manuel's verified OpenStreetMap municipal boundary with 28 categorized POIs.
 - **Live Weather, Windy Typhoon Radar & Emergency Hotlines:** Centered on `15.7975° N, 120.6072° E` with offline-ready PWA emergency fallback (`offline.html`, `sw.js`).
 - **Multilingual & Accessible:** Instant `EN / FIL / ILO` language switcher, `Ctrl+K` global search modal, floating accessibility toolbar, and passive Web Crypto SHA-256 anti-bot shield.
 - **Strict Static Security:** Clean URLs, strict CSP (no `'unsafe-inline'` in `script-src`), HSTS, COOP, `X-Frame-Options: DENY`, and automated PR Quality Gate.

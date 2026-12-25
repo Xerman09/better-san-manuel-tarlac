@@ -58,7 +58,6 @@
     { title: 'Our Lady of Remedies Parish', meta: 'Historic Catholic parish of San Manuel, Tarlac', category: 'Landmark', href: '#landmarks-section' },
     { title: 'Mais Festival Grounds', meta: 'Annual February corn harvest celebration', category: 'Landmark', href: '#landmarks-section' },
     { title: 'San Manuel Public Market', meta: 'Agricultural trade & logistics commerce center', category: 'Landmark', href: '#landmarks-section' },
-    { title: "Cresencia's Farm Resorts", meta: 'Agri-tourism & leisure destination in San Manuel', category: 'Landmark', href: '#landmarks-section' },
     { title: 'San Manuel Memorial Park', meta: 'Municipal memorial grounds', category: 'Landmark', href: '#landmarks-section' },
 
     // Hotlines & Utilities
