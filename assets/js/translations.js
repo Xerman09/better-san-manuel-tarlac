@@ -68,7 +68,6 @@
   const phraseTranslations = {
     fil: {
       'Incumbent (2019–Present)': 'Kasalukuyang Alkalde (2019–Kasalukuyan)',
-      'Post-War Era': 'Panahon Pagkatapos ng Digmaan',
       'Pre-1900s (Barrio San Jose)': 'Bago ang 1900s (Barrio San Jose)',
       '1909 (Municipal Independence)': '1909 (Pagsasarili Bilang Bayan)',
       '1918 (First Census as a Town)': '1918 (Unang Senso Bilang Bayan)',
@@ -78,7 +77,6 @@
     },
     ilo: {
       'Incumbent (2019–Present)': 'Agdama a Mayor (2019–Agdama)',
-      'Post-War Era': 'Kalpasan ti Gubat',
       'Pre-1900s (Barrio San Jose)': 'Sakbay ti 1900s (Barrio San Jose)',
       '1909 (Municipal Independence)': '1909 (Panagwaywayas kas Ili)',
       '1918 (First Census as a Town)': '1918 (Umuna a Senso kas Ili)',
