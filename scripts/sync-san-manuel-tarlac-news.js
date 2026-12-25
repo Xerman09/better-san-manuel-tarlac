@@ -58,7 +58,7 @@ function parseItems(xml) {
 (async () => {
   try {
     const res = await fetch(RSS_URL, {
-      headers: { 'User-Agent': 'BetterSanManuelBot/1.0 (https://bettersanmanueltarlac.org)' },
+      headers: { 'User-Agent': 'BetterSanManuelBot/1.0 (https://sanmanuel.bettertarlac.org)' },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
