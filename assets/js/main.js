@@ -40,4 +40,23 @@
       });
     });
   }
+
+  // Volunteer popup modal
+  const volOpen = document.getElementById('open-vol-popup');
+  const volClose = document.getElementById('close-vol-popup');
+  const volOverlay = document.getElementById('vol-popup-overlay');
+  if (volOpen && volOverlay) {
+    volOpen.addEventListener('click', () => { volOverlay.hidden = false; });
+    if (volClose) volClose.addEventListener('click', () => { volOverlay.hidden = true; });
+    volOverlay.addEventListener('click', (e) => {
+      if (e.target === volOverlay) volOverlay.hidden = true;
+    });
+  }
+
+  // Register offline-ready Service Worker (bettersanmanueltarlac-v1)
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    });
+  }
 })();

@@ -1449,6 +1449,101 @@
     </section>
   </main>
 
+  <!-- Phase 4.6: Footer, Volunteer Popup & Accessibility Bar -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img
+            src="assets/images/logo/logo-wordmark-light.svg"
+            alt="BetterSanManuel — San Manuel, Tarlac"
+            width="220"
+            height="44"
+            loading="lazy"
+            decoding="async"
+            style="margin-bottom: 0.85rem;"
+          />
+          <p style="font-size: 0.86rem; margin: 0 0 0.75rem; max-width: 340px;">
+            An independent, zero-cost civic portal built for the San Manuelenos and the people of the Municipality of San Manuel, Tarlac (Region III · ZIP 2309 · PSGC 0306914000).
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Portal Sections</h3>
+          <ul class="footer-links">
+            <li><a href="#about-sanmanuel">About San Manuel</a></li>
+            <li><a href="#municipal-services-gateway">Municipal Services</a></li>
+            <li><a href="#transparency-dashboard">Transparency Dashboard</a></li>
+            <li><a href="#explore-by-barangay">15 Barangays Map</a></li>
+            <li><a href="#gis-directory">GIS Directory</a></li>
+            <li><a href="#emergency-hotlines-directory">Emergency Hotlines</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Official LGU Links</h3>
+          <ul class="footer-links">
+            <li><a href="https://sanmanueltarlac.gov.ph" target="_blank" rel="noopener noreferrer">sanmanueltarlac.gov.ph</a></li>
+            <li><a href="https://www.facebook.com/LGUSanManuelTarlac" target="_blank" rel="noopener noreferrer">Official LGU Facebook</a></li>
+            <li><a href="https://sanmanueltarlac.gov.ph/citizens-charter/" target="_blank" rel="noopener noreferrer">Citizen&rsquo;s Charter</a></li>
+            <li><a href="https://sanmanueltarlac.gov.ph/lgu-directory/" target="_blank" rel="noopener noreferrer">LGU Directory</a></li>
+            <li><a href="https://notices.philgeps.gov.ph" target="_blank" rel="noopener noreferrer">PhilGEPS Portal</a></li>
+            <li><a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer">COA Audit Reports</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Open Civic Tech</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/Xerman09/better-san-manuel-tarlac" target="_blank" rel="noopener noreferrer">GitHub Repository</a></li>
+            <li><a href="mailto:volunteer@bettersanmanueltarlac.org">volunteer@bettersanmanueltarlac.org</a></li>
+            <li><a href="offline.html">Offline Emergency Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> BetterSanManuel Volunteer Initiative &middot; Built for San Manuelenos (San Manuel, Tarlac).</span>
+        <span>Data Sources: PSA 2024/2020 · COMELEC 2025 · DOF/BLGF CY 2024 · DPWH 1st DEO · LGU San Manuel</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volunteer Information Modal (#vol-popup-overlay) -->
+  <div id="vol-popup-overlay" class="vol-popup-overlay" role="dialog" aria-modal="true" aria-labelledby="vol-popup-title" hidden>
+    <div class="vol-popup-card">
+      <h2 id="vol-popup-title" style="margin-top: 0;">Built for the People of San Manuel, Tarlac</h2>
+      <p style="color: var(--text-secondary); font-size: 0.94rem;">
+        BetterSanManuel is an open-source, volunteer-maintained civic portal created for <strong>San Manuelenos</strong> at <strong>₱0 cost</strong> to taxpayers. All statistics, boundaries, and contacts are sourced exclusively from verified public records.
+      </p>
+      <div style="display: flex; justify-content: flex-end; gap: 0.65rem; margin-top: 1.25rem;">
+        <a href="https://github.com/Xerman09/better-san-manuel-tarlac" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Contribute on GitHub</a>
+        <button type="button" id="close-vol-popup" class="btn btn-outline">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Accessibility Toolbar -->
+  <div id="a11y-bar" class="a11y-bar" role="region" aria-label="Accessibility controls">
+    <div id="a11y-panel" class="a11y-panel" hidden>
+      <strong style="font-size: 0.85rem;">Accessibility</strong>
+      <button type="button" id="a11y-large-text"><i class="bi bi-type" aria-hidden="true"></i> Toggle Larger Text</button>
+      <button type="button" id="a11y-high-contrast"><i class="bi bi-contrast" aria-hidden="true"></i> Toggle High Contrast</button>
+      <button type="button" id="a11y-reset"><i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Reset Display</button>
+    </div>
+    <button
+      type="button"
+      id="a11y-toggle-btn"
+      class="a11y-toggle-btn"
+      aria-controls="a11y-panel"
+      aria-expanded="false"
+      aria-label="Toggle accessibility toolbar"
+      title="Accessibility options"
+    >
+      <i class="bi bi-universal-access" aria-hidden="true"></i>
+    </button>
+  </div>
+
   <!-- Ctrl+K Global Search Modal -->
   <div id="global-search-modal" class="search-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
     <div class="search-modal">
@@ -1479,6 +1574,8 @@
   <script src="assets/js/windy-radar.js" defer></script>
   <script src="assets/js/news-headlines.js" defer></script>
   <script src="assets/js/fb-feed.js" defer></script>
+  <script src="assets/js/human-check.js" defer></script>
+  <script src="assets/js/accessibility-bar.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
